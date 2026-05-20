@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <title>POST</title>
+</head>
+
+<body>
+
+    <section class="container">
+
+
+        <form  action="#">
+
+            <span>
+
+                <label for="name">Name</label>
+                <input id="name" type="text" required>
+            </span>
+
+            <span>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" required>
+
+            </span>
+
+            <span>
+
+                <label for="number">Phone</label>
+                <input id="number" type="number" required>
+
+            </span>
+
+            <div class="buttons">
+
+                <button id="submit" type="submit">Submit</button>
+
+            </div>
+
+        </form>
+
+
+    </section>
+
+    <section class="cards_Container">
+        <!--adding cards through JS-->
+
+<!-- form modal -->
+        <form id="form_modal" action="#">
+            <h2>Update Data</h2>
+
+            <span>
+
+                <label for="name2">Name</label>
+                <input id="name2" type="text" required>
+            </span>
+
+            <span>
+
+                <label for="email2">Email</label>
+                <input id="email2" type="email" required>
+
+            </span>
+
+            <span>
+
+                <label for="number2">Phone</label>
+                <input id="number2" type="number" required>
+
+            </span>
+
+            <div class="buttons">
+
+                <button id="update_modal">Update</button>
+                <button id="close" onclick="showForm()">Close</button>
+
+            </div>
+
+        </form>
+    </section>
+
+</body>
+
+</html>
